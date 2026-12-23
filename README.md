@@ -9,3 +9,6 @@ The site is published with GitHub Pages:
 - [ShrinkPix privacy policy](https://hmilitar.github.io/selah-apps/shrinkpix/privacy.html)
 - [MeterPro Sound privacy policy](https://hmilitar.github.io/selah-apps/meterpro-sound/privacy.html)
 - [LevelCraft privacy policy](https://hmilitar.github.io/selah-apps/levelcraft/privacy.html)
+- [PassSnap privacy policy](https://hmilitar.github.io/selah-apps/passsnap/privacy.html)
+- [VaultPDF privacy policy](https://hmilitar.github.io/selah-apps/vaultpdf/privacy.html)
+- [CutSheet privacy policy](https://hmilitar.github.io/selah-apps/cutsheet/privacy.html)
